@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生女生大作战_校园青春挑战赛_男生女生趣味对决</title>
+<meta name="description" content="男生女生大作战是一个面向校园与社区的青春挑战互动品牌，全年推出趣味对决、团队协作挑战与线下观赛活动，让男生女生在趣味比拼中增进友谊。">
+<meta name="keywords" content="男生女生大作战,校园青春挑战赛,男生女生趣味对决,团队协作挑战,线下观赛活动">
+<link rel="canonical" href="https://www.nanshengnvshengdazuozhan.cn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="男生女生大作战_校园青春挑战赛_男生女生趣味对决">
+<meta property="og:description" content="男生女生大作战：青春挑战互动品牌，年度赛季、趣味对决与团队协作挑战齐上阵。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#3c4bd6;
+  --brand-dark:#232c8f;
+  --brand-soft:#e8eaff;
+  --accent:#f2674a;
+  --accent-soft:#ffe6df;
+  --ink:#181c2b;
+  --ink-2:#4a5169;
+  --line:#d9dcec;
+  --bg:#f5f6fb;
+  --surface:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,44,143,.10);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.6vw,3.2rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,246,251,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.02rem,1.5vw,1.22rem);letter-spacing:.3px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--surface);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  padding:.42rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+  background:
+    radial-gradient(1100px 460px at 88% -10%,rgba(60,75,214,.18),transparent 62%),
+    radial-gradient(760px 380px at 4% 100%,rgba(242,103,74,.16),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--surface);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow span{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.05em;height:.32em;background:var(--accent-soft);z-index:-1;border-radius:4px}
+.hero-lead{color:var(--ink-2);max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border:none;cursor:pointer;
+  font:inherit;font-weight:700;padding:.72rem 1.4rem;border-radius:999px;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(60,75,214,.30)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--surface);color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stat{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-card{
+  background:var(--surface);border-radius:calc(var(--radius) + 6px);padding:.8rem;
+  box-shadow:var(--shadow);transform:rotate(.6deg);
+}
+.hero-card img{border-radius:var(--radius)}
+.hero-caption{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.6rem .5rem .3rem;font-size:.84rem;color:var(--ink-2)}
+
+/* section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-alt{background:linear-gradient(180deg,#fff, #f0f1fa)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcc2e8}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.16rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  font:inherit;font-size:.86rem;cursor:pointer;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink-2);padding:.34rem .9rem;border-radius:999px;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.28rem .5rem .28rem .9rem}
+.search-box input{border:none;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);padding:.28rem 0;min-width:9rem;outline:none}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;font:inherit;font-size:.82rem;padding:.3rem .85rem;cursor:pointer}
+.empty-hint{color:var(--ink-2);font-size:.92rem;padding:.6rem 0}
+
+/* match cards */
+.match-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.match{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.match:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.match img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.match-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.match-body h3{font-size:1.05rem;margin:0}
+.match-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.meta{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2)}
+.meta .pill{background:var(--accent-soft);color:#a63a22;padding:.1rem .55rem;border-radius:999px;font-weight:700}
+.match-actions{display:flex;gap:.5rem;align-items:center;padding-top:.2rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  font:inherit;font-size:.82rem;color:var(--ink-2);padding:.3rem .8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  position:relative;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 1.6rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:1.1rem;bottom:1.1rem;width:4px;
+  border-radius:0 4px 4px 0;background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--brand-dark);letter-spacing:.04em}
+.timeline h3{margin:.25rem 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#bcc2e8}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand);flex:0 0 auto;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#5a6be0);
+  color:#fff;border-radius:calc(var(--radius) + 8px);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+}
+.quote-band h2{color:#fff}
+.quote-band p{color:rgba(255,255,255,.86);margin-bottom:0}
+.quote-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.quote-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* footer */
+.site-footer{background:#141a33;color:#c7cbe4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer p{font-size:.9rem;color:#9aa0c0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b90b3;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#181c2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);z-index:99;opacity:0;transition:transform .3s,opacity .3s;
+  pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--brand-dark);cursor:pointer;
+  font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none;order:-1}
+  .grid-3,.match-grid{grid-template-columns:repeat(2,1fr)}
+  .quote-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav-links{
+    display:none;position:absolute;left:1.1rem;right:1.1rem;top:calc(100% + .4rem);
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:.6rem;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:.1rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.6rem .8rem}
+  .grid-2,.grid-3,.match-grid{grid-template-columns:1fr}
+  .hero-stat{gap:1rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{justify-content:space-between}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"男生女生大作战",
+  "url":"https://www.nanshengnvshengdazuozhan.cn/",
+  "description":"男生女生大作战是青春挑战互动品牌，全年推出趣味对决、团队协作挑战与线下观赛活动。",
+  "foundingDate":"2019",
+  "areaServed":"中国",
+  "sameAs":["https://www.nanshengnvshengdazuozhan.cn/events"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"男生女生大作战",
+  "url":"https://www.nanshengnvshengdazuozhan.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.nanshengnvshengdazuozhan.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#hero" aria-label="男生女生大作战 首页">
+      <span class="logo-mark" aria-hidden="true">对</span>
+      男生女生大作战
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" aria-current="true">品牌介绍</a></li>
+        <li><a href="#matches">对决项目</a></li>
+        <li><a href="#season">赛季日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">报名参与</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><span aria-hidden="true"></span>2026 冬季赛季 · 报名进行中</p>
+      <h1 id="heroTitle">男生女生大作战：一场把<em>默契</em>变成胜负的青春挑战</h1>
+      <p class="hero-lead">男生女生大作战不是简单的对抗赛，而是一套围绕协作、反应与策略设计的分组挑战体系。每一站活动把男生队与女生队放进同一片赛场，用闯关、协作与趣味对决，让陌生的同学迅速成为队友，让熟悉的朋友重新认识彼此。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#join">我要报名参赛</a>
+        <a class="btn btn-ghost" href="#matches">查看对决项目</a>
+      </div>
+      <div class="hero-stat">
+        <div><b>126</b><span>累计举办场次</span></div>
+        <div><b>3.8 万</b><span>参与人次</span></div>
+        <div><b>42 座</b><span>覆盖城市</span></div>
+        <div><b>4.9 分</b><span>参与者口碑</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="男生女生大作战现场，两队年轻人在户外场地进行趣味对决" width="900" height="600" loading="eager">
+      <figcaption class="hero-caption"><span>冬季赛季首场 · 协作接力对决</span><span>现场实拍</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Brand</p>
+      <h2 id="aboutTitle">男生女生大作战是什么</h2>
+      <p>2019 年，一群校园社团负责人想把体育课上那种又紧张又好笑的氛围搬到更大的舞台。于是男生女生大作战诞生了：它以男女混合分组为核心，通过一轮轮可上场、可围观、可复盘的挑战，让参与者在有限时间里完成从陌生到并肩的过程。七年来，赛制从一天的单场活动，成长为横跨四季的完整赛季。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">分组方式</span>
+        <h3>男生队与女生队同场</h3>
+        <p>每支队伍按性别比例对等组建，赛前由主办方随机抽签完成配对，避免熟人抱团，保证每一局都是真正的临场磨合。</p>
+      </article>
+      <article class="card">
+        <span class="tag">难度设计</span>
+        <h3>体力与脑力交替</h3>
+        <p>体能与策略轮次交替出现，不偏向任何一方，擅长不同技能的人都能在轮到自己时成为关键角色，胜负有悬念也讲道理。</p>
+      </article>
+      <article class="card">
+        <span class="tag">观赛体验</span>
+        <h3>人人都能看懂</h3>
+        <p>规则在开场前用三分钟讲完，现场配有计分板与主持解说，围观的同学可以随时加入加油区，赛后还能拿到团队复盘卡。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="matches" aria-labelledby="matchesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Challenges</p>
+      <h2 id="matchesTitle">男生女生大作战对决项目</h2>
+      <p>赛季共设置七类对决项目，按场地与人数灵活组合。下面的卡片可以按类型筛选，也可以直接输入关键词检索，找到适合自己队伍的那一项。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="按类型筛选对决项目">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="协作" aria-pressed="false">协作闯关</button>
+        <button class="chip" type="button" data-filter="反应" aria-pressed="false">反应竞速</button>
+        <button class="chip" type="button" data-filter="策略" aria-pressed="false">策略博弈</button>
+        <button class="chip" type="button" data-filter="舞台" aria-pressed="false">舞台表现</button>
+      </div>
+      <form class="search-box" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="搜索项目，如：接力、盲盒、闯关" aria-label="搜索对决项目">
+        <button type="submit">检索</button>
+      </form>
+    </div>
+
+    <div class="match-grid" id="matchGrid">
+      <article class="match" data-type="协作" data-keywords="接力 默契 协作 速度">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=640&q=70" alt="男生女生大作战中的双人默契接力关卡，队员在接力区交接道具" loading="lazy" width="640" height="400">
+        <div class="match-body">
+          <span class="meta"><span class="pill">协作闯关</span> 12 分钟 / 队</span>
+          <h3>默契接力</h3>
+          <p>男生女生各跑半程，在交接区完成一次信息传递。看似比速度，其实赛点在传对、传准，交接失误比慢两秒更致命。</p>
+          <div class="match-actions">
+            <button class="icon-btn like-btn" type="button" data-count="128">♥ 点赞 <span class="num">128</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match" data-type="反应" data-keywords="反应 抢答 信号 竞速">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=640&q=70" alt="反应竞速关卡中队员盯紧信号灯准备起跑" loading="lazy" width="640" height="400">
+        <div class="match-body">
+          <span class="meta"><span class="pill">反应竞速</span> 8 分钟 / 队</span>
+          <h3>信号抢答</h3>
+          <p>灯亮即动，灯未亮就动则扣分。考验的是投入程度与情绪控制，越紧张越容易抢跑，也最能看出队伍里的定心丸是谁。</p>
+          <div class="match-actions">
+            <button class="icon-btn like-btn" type="button" data-count="96">♥ 点赞 <span class="num">96</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match" data-type="策略" data-keywords="策略 盲盒 选择 博弈">
+        <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=640&q=70" alt="策略博弈关卡中两队正在讨论盲盒选择方案" loading="lazy" width="640" height="400">
+        <div class="match-body">
+          <span class="meta"><span class="pill">策略博弈</span> 15 分钟 / 队</span>
+          <h3>盲盒关卡</h3>
+          <p>每轮随机开出任务卡，队伍需在三十秒内决定执行或放弃。取舍比能力更重要，敢不敢放弃一条看似稳赢的路线，往往决定最终名次。</p>
+          <div class="match-actions">
+            <button class="icon-btn like-btn" type="button" data-count="154">♥ 点赞 <span class="num">154</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match" data-type="协作" data-keywords="障碍 闯关 团队 配合">
+        <img src="https://images.unsplash.com/photo-1517960413843-0aee8e2b3285?auto=format&fit=crop&w=640&q=70" alt="团队障碍闯关关卡，队员相互搀扶通过低矮障碍" loading="lazy" width="640" height="400">
+        <div class="match-body">
+          <span class="meta"><span class="pill">协作闯关</span> 20 分钟 / 队</span>
+          <h3>障碍穿越</h3>
+          <p>全队必须保持连接状态穿过五道障碍，任何一人掉队都要重新通过。它不奖励最快的那个人，只奖励最稳的那一队。</p>
+          <div class="match-actions">
+            <button class="icon-btn like-btn" type="button" data-count="112">♥ 点赞 <span class="num">112</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match" data-type="舞台" data-keywords="舞台 表现 即兴 表演">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" alt="舞台表现关卡中队员正在即兴完成小组表演" loading="lazy" width="640" height="400">
+        <div class="match-body">
+          <span class="meta"><span class="pill">舞台表现</span> 10 分钟 / 队</span>
+          <h3>即兴演出</h3>
+          <p>抽到主题后五分钟备场，男女搭配完成一段不计时的短表演。评分看配合与应变，不看才艺高低，社恐也能稳稳过关。</p>
+          <div class="match-actions">
+            <button class="icon-btn like-btn" type="button" data-count="87">♥ 点赞 <span class="num">87</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match" data-type="策略" data-keywords="问答 知识 抢分 判断">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fdd7b?auto=format&fit=crop&w=640&q=70" alt="知识抢分关卡里两队成员围坐讨论题目答案" loading="lazy" width="640" height="400">
+        <div class="match-body">
+          <span class="meta"><span class="pill">策略博弈</span> 12 分钟 / 队</span>
+          <h3>知识抢分</h3>
+          <p>题目覆盖生活常识、校园趣事与逻辑推理，答对加分、答错倒扣。敢不敢押上一轮积累的分数，是这一关最让人屏息的瞬间。</p>
+          <div class="match-actions">
+            <button class="icon-btn like-btn" type="button" data-count="73">♥ 点赞 <span class="num">73</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match" data-type="反应" data-keywords="口令 反转 敏捷 趣味">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=640&q=70" alt="口令反转关卡中队员按指令反向完成动作" loading="lazy" width="640" height="400">
+        <div class="match-body">
+          <span class="meta"><span class="pill">反应竞速</span> 6 分钟 / 队</span>
+          <h3>口令反转</h3>
+          <p>听到指令要做相反动作，出错一次全队重来。全场笑声最密集的一关，也是最能迅速破冰、让新队友放松下来的关卡。</p>
+          <div class="match-actions">
+            <button class="icon-btn like-btn" type="button" data-count="63">♥ 点赞 <span class="num">63</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的对决项目，换个关键词试试，比如「接力」或「盲盒」。</p>
+  </div>
+</section>
+
+<section id="season" aria-labelledby="seasonTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Season</p>
+      <h2 id="seasonTitle">2026 至 2027 赛季日历</h2>
+      <p>男生女生大作战采用四季赛季制，每个赛季都有独立的主题活动与积分规则。以下为已确认的近期站次，报名通道在开赛前十天开放。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-24">2026 年 12 月 24 日</time>
+        <h3>冬季首站 · 协作之夜</h3>
+        <p>在室内综体举行，主打协作闯关与默契接力。适合首次参与的新队伍，现场设新手指引区，报名人数上限 240 人。</p>
+      </li>
+      <li>
+        <time datetime="2027-01-16">2027 年 1 月 16 日</time>
+        <h3>冬季第二站 · 反应风暴</h3>
+        <p>以反应竞速类项目为主，节奏快、回合短。赛后开放自由练习区，两支队伍可以约定加赛，是观察团队默契提高最快的一站。</p>
+      </li>
+      <li>
+        <time datetime="2027-03-20">2027 年 3 月 20 日</time>
+        <h3>春季开幕站 · 校园巡回首场</h3>
+        <p>校园巡回赛正式启动，首场设置男女混合抽签制，赛前有 20 分钟破冰环节，帮助不同院系的同学快速熟悉彼此。</p>
+      </li>
+      <li>
+        <time datetime="2027-05-08">2027 年 5 月 8 日</time>
+        <h3>春季总决赛 · 城市冠军之夜</h3>
+        <p>各分站优胜队同场竞技，采用双败淘汰赛制。决赛轮次加入盲盒关卡与即兴演出，观赏性与悬念都拉到赛季最高点。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section-alt" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">FAQ</p>
+      <h2 id="faqTitle">关于男生女生大作战的常见问题</h2>
+      <p>第一次参与的同学最常问的几个问题，整理如下。点击标题即可展开答案。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>没有运动基础，能参加男生女生大作战吗？</summary>
+        <p>完全可以。所有项目都按「零基础可上场」标准设计，体力类关卡设有强度档位，策略与舞台类项目更看重配合和判断。每支队伍赛前都有一次不强制的热身说明，工作人员会在现场协助调整难度。</p>
+      </details>
+      <details>
+        <summary>报名后可以自己组队吗？</summary>
+        <p>可以。报名时可以选择「自带队友」或「随机匹配」。选择随机匹配的队伍会由抽签决定成员，这也是男生女生大作战推荐的参与方式，陌生组合带来的临场配合往往比拼熟人更有意思。</p>
+      </details>
+      <details>
+        <summary>男生队和女生队在规则上是否公平？</summary>
+        <p>赛制采用男女混合分组，两队性别比例一致，项目难度对双方完全相同。所有计分规则赛前公开，裁判全程执行同一套标准，赛后可在复盘区查看每一轮得分明细。</p>
+      </details>
+      <details>
+        <summary>赛季积分如何计算，会影响下一站吗？</summary>
+        <p>每一站按名次获得赛季积分，单站冠军获得最高分，后续站次可累积。赛季结束时积分排名靠前的队伍直接入围总决赛，未入围的队伍也能参加开放赛段，积分不清零。</p>
+      </details>
+      <details>
+        <summary>现场可以拍照和录像吗？</summary>
+        <p>欢迎记录。现场设有专门的拍摄区与观赛区，避免影响正在进行的关卡。拍摄内容请尊重队友意愿，涉及他人正脸的画面发布前建议先征得同意，这也是男生女生大作战一直强调的现场默契。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="quote-band">
+      <div>
+        <h2 id="joinTitle">把下一场输赢，交给临场默契</h2>
+        <p>冬季赛季报名通道已经开启，你可以个人报名等待随机匹配，也可以以队伍名义整体入场。报名成功后，系统会在开赛前三天发送集合时间与项目清单，提前看一眼规则，现场可以少紧张一点。</p>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;justify-content:flex-start">
+        <button class="btn btn-primary" id="copyLink" type="button">复制报名链接</button>
+        <a class="btn btn-ghost" href="#matches">先看项目说明</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>男生女生大作战</h3>
+        <p>以男女混合分组为核心的青春挑战品牌，用协作、反应与策略类对决，让参与者在真实的临场配合中建立默契。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#matches">对决项目</a></li>
+          <li><a href="#season">赛季日历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">个人报名</a></li>
+          <li><a href="#join">队伍报名</a></li>
+          <li><a href="#season">分站赛程</a></li>
+          <li><a href="#faq">规则说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>活动咨询：hi@nanshengnvshengdazuozhan.cn</li>
+          <li>赛事合作：coop@nanshengnvshengdazuozhan.cn</li>
+          <li>服务时间：周一至周日 10:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男生女生大作战 · 保留所有权利</span>
+      <span>青春挑战 · 校园巡回 · 男生女生趣味对决</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','matches','season','faq','join'];
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function highlight(){
+    var pos = window.scrollY + 140, current = 'about';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function(a){
+      a.setAttribute('aria-current', a.getAttribute('href') === '#' + current ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#matchGrid .match'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOK = currentFilter === 'all' || card.dataset.type === currentFilter;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var queryOK = !q || text.indexOf(q) > -1;
+      var show = typeOK && queryOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.dataset.filter;
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){ showToast('已按「' + searchInput.value.trim() + '」筛选项目'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这个项目点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该对决项目' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('报名链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('报名链接已复制'); }catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
