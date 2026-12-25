@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy免费影院_在线高清看电影_免费影视资源导航</title>
+<meta name="description" content="yy免费影院，提供免费影院资源导航、在线高清看电影频道分类与观影指南，片库更新快，多端适配流畅播放。">
+<meta name="keywords" content="yy免费影院,免费影院,在线观影,高清电影,影视导航">
+<meta name="theme-color" content="#0f2f4f">
+<link rel="canonical" href="https://www.yymianfeiyingyuan.example/">
+<style>
+:root{
+  --primary:#0f2f4f;
+  --primary-2:#1b4f7a;
+  --accent:#e07a3f;
+  --accent-soft:#f6d9c6;
+  --ink:#1a2028;
+  --muted:#5a6675;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --shadow:0 10px 28px rgba(15,47,79,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,var(--primary) 0%,var(--primary-2) 60%,#24657f 100%);
+  color:#eaf2fa;
+  font-size:.86rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
+.topbar strong{color:#fff}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;color:var(--primary);letter-spacing:.5px}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#b9522a);
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(224,122,63,.35);
+}
+.nav-links{display:flex;gap:.35rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  padding:.45rem .85rem;border-radius:999px;font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eaf1f8;color:var(--primary);outline:none}
+.nav-links a[aria-current="true"]{background:var(--primary);color:#fff}
+.menu-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* 英雄区 */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 88% -10%,rgba(224,122,63,.20),transparent 60%),
+    linear-gradient(180deg,#eef4fa 0%,#f4f7fb 100%);
+  padding:clamp(2rem,5vw,4.2rem) 0 clamp(1.6rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--primary-2);
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.22;margin:0 0 .9rem;
+  color:var(--primary);letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:1.02rem;color:var(--muted);max-width:56ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.96rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 22px rgba(15,47,79,.24)}
+.btn-primary:hover{background:var(--primary-2);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--primary)}
+.btn-ghost:hover{border-color:var(--primary-2);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative;
+  border:1px solid #e3ebf3;background:#fff;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;
+  background:linear-gradient(180deg,transparent,rgba(9,30,50,.86));
+  color:#eaf2fa;font-size:.86rem;
+}
+
+/* 通用区块 */
+section.block{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.25rem 0 .6rem;color:var(--primary);letter-spacing:-.3px}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--primary)}
+.section-head p{color:var(--muted);margin:0}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--primary)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 筛选 */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.94rem;background:#f9fbfd;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--primary-2);background:#fff;box-shadow:0 0 0 3px rgba(27,79,122,.12)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(15,47,79,.06);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfdbe8}
+.card-media{position:relative;overflow:hidden;background:#e8eef5}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,47,79,.86);color:#fff;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:999px;
+}
+.rate{
+  position:absolute;right:.7rem;bottom:.7rem;background:var(--accent);color:#fff;
+  font-size:.8rem;font-weight:700;padding:.16rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8794a4}
+.card-actions{display:flex;gap:.5rem;margin-top:.5rem}
+.icon-btn{
+  flex:1;border:1px solid var(--line);background:#f9fbfd;border-radius:10px;
+  padding:.45rem .3rem;font-size:.84rem;color:var(--muted);cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--primary-2);color:var(--primary);background:#eef4fa}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a94a17;font-weight:600}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 特色两栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:#33414f}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  background:#e4f1ea;color:var(--ok);font-size:.78rem;font-weight:800;margin-top:.15rem;
+}
+
+/* 资讯列表 */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.news article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.news article:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news time{font-size:.8rem;color:var(--accent);font-weight:700}
+.news p{font-size:.9rem;color:var(--muted);margin:.5rem 0 0}
+.news a h3:hover{color:var(--accent)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c6d6e6;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;color:var(--primary);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* 收藏提示条 */
+.tip{
+  margin-top:1.2rem;display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;
+  background:#eef4fa;border:1px solid #d6e3f0;border-radius:12px;padding:.85rem 1rem;font-size:.9rem;color:var(--primary-2);
+}
+
+/* 页脚 */
+footer.site{
+  background:var(--primary);color:#c9dcec;padding:2.4rem 0 1.2rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-brand p{font-size:.9rem;line-height:1.8;margin:.6rem 0 0;max-width:34ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#a7c1d6;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,47,79,.3);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:focus-visible{outline:3px solid var(--accent)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(16,38,60,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:70;
+  box-shadow:0 10px 24px rgba(0,0,0,.24);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-flex}
+  .nav{flex-wrap:wrap}
+  .nav-links{
+    display:none;flex-direction:column;width:100%;gap:.2rem;
+    padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7rem .9rem;border-radius:10px}
+  .topbar .wrap{font-size:.8rem}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-figure figcaption{font-size:.8rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"yy免费影院",
+  "alternateName":"yy免费影院免费影院影视导航",
+  "url":"https://www.yymianfeiyingyuan.example/",
+  "description":"yy免费影院提供免费影院资源导航、在线高清看电影频道分类与观影指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yymianfeiyingyuan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"yy免费影院",
+    "url":"https://www.yymianfeiyingyuan.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>今日更新 <strong id="todayCount">318</strong> 条免费影院片源导航 · 支持多端观看</span>
+    <span>服务时间：每日 08:00 — 24:00</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="yy免费影院首页">
+      <span class="mark">YY</span>
+      <span>yy免费影院</span>
+    </a>
+    <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#channels" class="nav-a">频道导航</a></li>
+        <li><a href="#curated" class="nav-a">精选片单</a></li>
+        <li><a href="#guide" class="nav-a">观影指南</a></li>
+        <li><a href="#news" class="nav-a">影视资讯</a></li>
+        <li><a href="#faq" class="nav-a">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 英雄区 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026 冬季版 · 免费影院导航</span>
+        <h1>yy免费影院：把<em>免费影院</em>的清晰片库装进浏览器</h1>
+        <p class="lead">yy免费影院以频道分类、片源导航和观影指南为核心，帮助你在海量内容中快速定位想看的类型。频道按电影、剧集、纪录、动画、综艺逐一整理，页面轻量、加载迅速，手机、平板与桌面端均可流畅浏览。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">进入频道导航</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/id/1043/900/620" alt="yy免费影院首页展示的影院放映厅与银幕光影" loading="eager" width="900" height="620">
+        <figcaption>yy免费影院首页推荐位 · 每日整理更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b id="totalCount">1286</b><span>导航条目总数</span></div>
+        <div class="stat"><b>26</b><span>细分内容频道</span></div>
+        <div class="stat"><b>4.8</b><span>用户综合评分</span></div>
+        <div class="stat"><b>7×24</b><span>片库巡检更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 频道导航 -->
+  <section class="block" id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Channels</span>
+        <h2>免费影院频道导航</h2>
+        <p>按题材与时长筛选，输入关键词即可实时过滤下方片单，点击标签切换推荐频道。所有条目均为 yy免费影院编辑整理的内容导航。</p>
+      </div>
+
+      <div class="filters" role="search">
+        <div class="search-box">
+          <label class="skip" for="q">搜索频道</label>
+          <input id="q" type="search" placeholder="搜索片名、类型或关键词，如：悬疑" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="tablist" aria-label="频道筛选">
+          <button class="chip on" data-cat="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-cat="电影" role="tab" aria-selected="false">电影</button>
+          <button class="chip" data-cat="剧集" role="tab" aria-selected="false">剧集</button>
+          <button class="chip" data-cat="纪录" role="tab" aria-selected="false">纪录</button>
+          <button class="chip" data-cat="动画" role="tab" aria-selected="false">动画</button>
+        </div>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="电影" data-title="深海回声 悬疑 犯罪" data-tags="悬疑 犯罪 华语">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1051/600/400" alt="悬疑电影深海回声的海报画面，冷色调水下场景" loading="lazy" width="600" height="400">
+            <span class="badge">电影</span><span class="rate">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p>一支深海科考队在海沟附近收到异常信号，线索指向三年前失踪的补给船。叙事克制，悬念层层推进。</p>
+            <div class="card-meta"><span>2026 · 118 分钟</span><span class="like-count">126</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-n="126"><span>♡ 有用</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span>☆ 收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="长桥以南 都市 群像" data-tags="都市 群像 剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1033/600/400" alt="都市剧集长桥以南的街景剧照，傍晚车流与灯光" loading="lazy" width="600" height="400">
+            <span class="badge">剧集</span><span class="rate">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>长桥以南</h3>
+            <p>以一条即将改造的老街为舞台，讲述四户人家在十二集里的日常交叠，节奏舒缓耐看。</p>
+            <div class="card-meta"><span>2026 · 12 集</span><span class="like-count">98</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-n="98"><span>♡ 有用</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span>☆ 收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="候鸟航线 自然 纪录" data-tags="自然 纪录 生态">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1015/600/400" alt="自然纪录片候鸟航线的湿地群鸟飞行画面" loading="lazy" width="600" height="400">
+            <span class="badge">纪录</span><span class="rate">9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>候鸟航线</h3>
+            <p>跟随一条跨越四个气候带的迁徙通道，记录湿地修复后鸟群数量回升的真实过程。</p>
+            <div class="card-meta"><span>2025 · 6 集</span><span class="like-count">143</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-n="143"><span>♡ 有用</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span>☆ 收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="星尘邮局 奇幻 成长" data-tags="奇幻 成长 动画">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1024/600/400" alt="动画片星尘邮局的星空主题插画场景" loading="lazy" width="600" height="400">
+            <span class="badge">动画</span><span class="rate">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>星尘邮局</h3>
+            <p>一座只在夜里营业的小邮局，负责投递寄给未来的信件，画风温暖，适合亲子共看。</p>
+            <div class="card-meta"><span>2026 · 96 分钟</span><span class="like-count">117</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-n="117"><span>♡ 有用</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span>☆ 收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="第七个窗口 剧情 家庭" data-tags="剧情 家庭 华语">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1058/600/400" alt="家庭剧情片第七个窗口的老楼窗景剧照" loading="lazy" width="600" height="400">
+            <span class="badge">电影</span><span class="rate">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个窗口</h3>
+            <p>老楼加装电梯的三个月里，七户人家在楼道间的协商与体谅，台词扎实，生活质感强。</p>
+            <div class="card-meta"><span>2025 · 104 分钟</span><span class="like-count">86</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-n="86"><span>♡ 有用</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span>☆ 收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="夜班急诊 职场 医疗" data-tags="医疗 职场 群像">
+          <div class="card-media">
+            <img src="https://picsum.photos/id/1080/600/400" alt="医疗剧集夜班急诊的走廊灯光场景" loading="lazy" width="600" height="400">
+            <span class="badge">剧集</span><span class="rate">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班急诊</h3>
+            <p>镜头对准医院最忙的零点到清晨，用一整个夜晚串联起十位医护的真实选择。</p>
+            <div class="card-meta"><span>2026 · 16 集</span><span class="like-count">109</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" data-n="109"><span>♡ 有用</span></button>
+              <button class="icon-btn fav" aria-pressed="false"><span>☆ 收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="tip">
+        <span>找到想看的内容了吗？</span>
+        <button class="btn btn-ghost" id="copyLink" style="padding:.45rem 1rem;font-size:.86rem">复制本页链接</button>
+        <span>把 yy免费影院 加入浏览器书签，下次可直接访问。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section class="block" id="curated" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <div class="section-head" style="margin-bottom:.9rem">
+          <span class="kicker">Curated</span>
+          <h2>本周精选片单与编辑点评</h2>
+        </div>
+        <p style="color:var(--muted)">每周一，yy免费影院编辑团队会依据观看完成度、口碑讨论量与内容完整度，从免费影院导航库中挑出六个值得优先打开的作品。片单不作平台绑定，只呈现题材、时长与适看人群，方便你按当晚的时间块挑选。</p>
+        <ul class="checklist">
+          <li>按 30 分钟 / 90 分钟 / 通宵三种时长块分组，减少选择成本。</li>
+          <li>标注语言、字幕与画质等级，避免反复试探播放。</li>
+          <li>同一导演作品自动聚合，方便连贯观看风格脉络。</li>
+          <li>纪录片频道单独列出，适合周末白天环境观看。</li>
+          <li>片单每周一更新，历史片单可在资讯栏回看。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/id/1063/760/570" alt="yy免费影院精选片单的编辑看片会现场，投影银幕与观众席" loading="lazy" width="760" height="570">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>使用 yy免费影院 的观影指南</h2>
+        <p>从打开页面到稳定播放，下面四步解释了 yy免费影院 的推荐逻辑与浏览方式。页面本身不存放视频文件，仅做内容导航与信息整理。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time>第一步 · 频道归类</time>
+          <h3>先选时长，再选题材</h3>
+          <p>晚间空闲通常集中在 90 分钟以内，可优先进入电影频道；周末白天更适合打开纪录频道，连续集数能够带来更完整的观看节奏。</p>
+        </article>
+        <article>
+          <time>第二步 · 关键词过滤</time>
+          <h3>用搜索框缩短决策时间</h3>
+          <p>在频道导航的搜索框输入片名片段、题材或年份，列表会即时过滤并同步更新条目计数，输入"悬疑"可一次性看到所有相关卡片。</p>
+        </article>
+        <article>
+          <time>第三步 · 收藏与复用</time>
+          <h3>把想看的条目固定下来</h3>
+          <p>点击卡片上的收藏按钮可切换选中状态，星标点亮后本屏保持记录，方便先挑选后统一观看，减少重复翻找。</p>
+        </article>
+        <article>
+          <time>第四步 · 反馈更新</time>
+          <h3>让导航库持续可用</h3>
+          <p>若某个条目信息缺失、时长不准或类型标注有误，可通过下方常见问题中的方式反馈，编辑会在 24 小时内复核并修正。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="block" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>影视资讯与频道动态</h2>
+        <p>围绕片库更新、类型趋势与观看习惯的短资讯，帮助你在打开 yy免费影院 前先了解本周内容结构的变化。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time>2026-12-22</time>
+          <a href="#channels"><h3>冬季片库结构调整</h3></a>
+          <p>电影频道新增家庭与治愈两类标签，纪录片频道将生态题材独立成组，整体浏览路径缩短了一层。</p>
+        </article>
+        <article>
+          <time>2026-12-18</time>
+          <a href="#curated"><h3>悬疑类内容热度回升</h3></a>
+          <p>近两周悬疑与犯罪题材的完成率明显上升，短集数剧集在夜间的打开率高于长片，成为工作日首选。</p>
+        </article>
+        <article>
+          <time>2026-12-12</time>
+          <a href="#guide"><h3>移动端阅读体验优化</h3></a>
+          <p>频道卡片在窄屏下的图文比例重新校准，操作按钮增大至更易点击的尺寸，减少误触与二次滚动。</p>
+        </article>
+        <article>
+          <time>2026-12-05</time>
+          <a href="#faq"><h3>音频播放建议</h3></a>
+          <p>建议使用有线耳机或外放设备观看，避免部分移动浏览器在切换标签页时自动降低媒体音量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 yy免费影院 的常见问题</h2>
+        <p>针对访问方式、内容来源、更新频率与页面使用体验的集中说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>yy免费影院 提供什么内容？</summary>
+          <p>本站是一个影视内容导航页，按电影、剧集、纪录、动画四类整理条目信息，包括片名、题材、时长、适看人群与简要点评，便于快速筛选。页面不提供视频文件下载。</p>
+        </details>
+        <details>
+          <summary>为什么搜索后列表为空？</summary>
+          <p>说明当前片单中没有匹配该关键词的条目。可尝试更短的关键词，或点击"全部"标签清空筛选条件后重新查找。</p>
+        </details>
+        <details>
+          <summary>收藏状态会保存吗？</summary>
+          <p>收藏按钮的选中状态在本次浏览会话中保持可见；如需长期记录，建议使用浏览器的书签功能，或复制本页链接保存。</p>
+        </details>
+        <details>
+          <summary>片库多久更新一次？</summary>
+          <p>导航条目每日巡检一次，片单与精选推荐每周一更新，资讯栏目每隔数日发布频道动态，重大结构调整会单独公告。</p>
+        </details>
+        <details>
+          <summary>移动端使用时有什么建议？</summary>
+          <p>建议保持竖屏浏览，通过顶部菜单切换到对应区块；在弱网环境下可先加载文字信息，再逐步加载封面图片。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>yy免费影院</h4>
+        <p>yy免费影院是一个专注影视内容导航的中文页面，整理电影、剧集、纪录与动画的条目信息，帮助用户高效找到下一部想看的作品。</p>
+      </div>
+      <div>
+        <h4>频道</h4>
+        <ul>
+          <li><a href="#channels">免费影院频道导航</a></li>
+          <li><a href="#curated">本周精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#channels">关键词搜索</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#guide">内容整理原则</a></li>
+          <li><a href="#news">更新日志</a></li>
+          <li><a href="#faq">反馈与建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 yy免费影院 · 免费影院影视导航</span>
+      <span>页面内容为导航与信息整理，不含视频源</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.matches('a')){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var q = document.getElementById('q');
+  var chips = document.getElementById('chips');
+  var grid = document.getElementById('grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = q.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat;
+      var text = (card.dataset.title + ' ' + card.dataset.tags + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okKw = (kw === '' || text.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的片单，试试更短的关键词或切换频道标签。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+  q.addEventListener('input', applyFilter);
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){
+      c.classList.remove('on');
+      c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('on');
+    btn.setAttribute('aria-selected','true');
+    currentCat = btn.dataset.cat;
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var on = like.classList.toggle('on');
+      var n = parseInt(like.dataset.n, 10) || 0;
+      like.dataset.n = on ? n + 1 : n - 1;
+      like.querySelector('span').textContent = (on ? '♥ 已赞 ' : '♡ 有用 ') ;
+      var meta = like.closest('.card').querySelector('.like-count');
+      if(meta) meta.textContent = like.dataset.n;
+      showToast(on ? '已标记为有用' : '已取消标记');
+      return;
+    }
+    var fav = e.target.closest('.fav');
+    if(fav){
+      var on2 = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', on2 ? 'true' : 'false');
+      fav.querySelector('span').textContent = on2 ? '★ 已收藏' : '☆ 收藏';
+      showToast(on2 ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['channels','curated','guide','news','faq'].map(function(id){ return document.getElementById(id); });
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
