@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十大永久免费的软件apk_安卓长期免费应用推荐_永久免费apk下载</title>
+<meta name="description" content="盘点十大永久免费的软件apk，涵盖工具、影音、效率与影音安全下载平台推荐，附长期可用性判断、下载安装防坑与常见问题解答。">
+<meta name="keywords" content="十大永久免费的软件apk,永久免费软件,apk下载,安卓免费应用">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="十大永久免费的软件apk_安卓长期免费应用推荐">
+<meta property="og:description" content="十大永久免费的软件apk深度盘点：哪些应用真的长期免费，下载渠道如何选择，安装前要注意什么。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b5cff;
+  --brand-dark:#1b3fd0;
+  --brand-soft:#e8eeff;
+  --accent:#00b58a;
+  --ink:#141a2a;
+  --ink-2:#3d4760;
+  --muted:#6b7590;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,38,84,.08);
+  --shadow-hover:0 16px 40px rgba(24,38,84,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:1.6rem;height:1.6rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.logo span{color:var(--brand)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);font-size:.95rem
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(43,92,255,.22),transparent 60%),
+    radial-gradient(700px 360px at 92% 8%,rgba(0,181,138,.20),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eef3ff);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.35;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:44em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:12px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,92,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem;padding:0;list-style:none;font-size:.85rem;color:var(--ink-2)}
+.hero-badges li{background:rgba(255,255,255,.8);border:1px solid var(--line);padding:.28rem .7rem;border-radius:999px}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff;
+  border:1px solid var(--line)
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;line-height:1.4}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem
+}
+
+/* Filters */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);min-width:0
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .18s ease
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  box-shadow:0 2px 8px rgba(24,38,84,.04)
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d3f7}
+.card-top{display:flex;align-items:center;gap:.8rem}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;flex:0 0 auto;
+  display:grid;place-items:center;font-size:1.2rem;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),#5c86ff)
+}
+.card-icon.g{background:linear-gradient(135deg,#00b58a,#31d3ac)}
+.card h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card .tagline{font-size:.8rem;color:var(--muted);margin:.1rem 0 0}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem;list-style:none;padding-left:0}
+.card-tags li{font-size:.74rem;color:var(--brand-dark);background:var(--brand-soft);padding:.16rem .55rem;border-radius:999px}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.4rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.like-count{font-size:.84rem;color:var(--muted);margin-left:auto}
+.empty{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Guide */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.2rem}
+.guide-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.guide-item h3{margin:.6rem 0 .4rem;font-size:1.02rem}
+.guide-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.guide-num{
+  width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem
+}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.split-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .8rem;line-height:1.42}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.5rem}
+.check-list li{padding-left:1.7rem;position:relative;font-size:.94rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:border-color .18s ease,box-shadow .18s ease}
+.faq details[open]{border-color:#c7d3f7;box-shadow:0 6px 20px rgba(24,38,84,.07)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.1rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-body{padding:1rem 1.1rem 1.2rem}
+.news-body time{font-size:.78rem;color:var(--muted)}
+.news-body h3{font-size:1rem;margin:.35rem 0 .5rem;line-height:1.5}
+.news-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#1b3fd0,#2b5cff 45%,#00b58a);
+  color:#fff;border-radius:22px;padding:2.2rem clamp(1.2rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 45px rgba(27,63,208,.28)
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0;opacity:.92;font-size:.95rem;max-width:46em}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+
+/* Toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:99;max-width:88vw
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;z-index:60
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Footer */
+.site-footer{background:#101728;color:#c3cbdd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9b3c9}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#c3cbdd;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #26304a;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8c97b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.4rem;margin-top:.4rem
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 1.8rem}
+  .cta-band{padding:1.6rem 1.2rem;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="十大永久免费的软件apk 首页">十大永久免费的软件<span>apk</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav aria-label="页面导航">
+      <ul class="nav" id="siteNav">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#list">十大榜单</a></li>
+        <li><a href="#guide">筛选与判断</a></li>
+        <li><a href="#safe">安装与安全</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>十大永久免费的软件apk，<em>长期可用</em>的安卓应用怎么选</h1>
+        <p class="lead">“永久免费”不是一句宣传口号，而是一套可以验证的使用逻辑：核心功能不设付费墙、无强制会员弹窗、无需持续订阅即可完成主要任务。本页面围绕十大永久免费的软件apk 展开盘点，从工具、影音到效率与安全，给出筛选标准、下载渠道建议与安装注意事项，帮助你在安卓设备上少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#list">查看十大榜单</a>
+          <a class="btn btn-ghost" href="#guide">先看判断标准</a>
+        </div>
+        <ul class="hero-badges">
+          <li>无订阅才叫永久免费</li>
+          <li>功能完整度优先</li>
+          <li>渠道来源可核查</li>
+          <li>更新日期 2026-12-24</li>
+        </ul>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="安卓手机屏幕上展示多款免费apk应用的界面" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="list">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">年度盘点</span>
+        <h2>十大永久免费的软件apk 精选清单</h2>
+        <p>以下应用按“核心功能长期免费、广告干扰可控、安装包轻量、维护活跃”四条标准筛选。可直接用下方搜索框过滤名称，或按分类标签查看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索应用</label>
+          <input id="searchInput" type="search" placeholder="输入名称或功能关键词，如：播放、扫描、笔记" autocomplete="off">
+        </div>
+        <ul class="chips" id="chips" role="group" aria-label="分类筛选">
+          <li><button class="chip" data-cat="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-cat="工具" aria-pressed="false">工具</button></li>
+          <li><button class="chip" data-cat="影音" aria-pressed="false">影音</button></li>
+          <li><button class="chip" data-cat="效率" aria-pressed="false">效率</button></li>
+          <li><button class="chip" data-cat="安全" aria-pressed="false">安全</button></li>
+        </ul>
+      </div>
+      <p class="result-tip" id="resultTip" role="status" aria-live="polite">当前显示 10 款应用。</p>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="影音" data-name="VLC 播放器 万能 视频 音频 本地">
+          <div class="card-top">
+            <div class="card-icon">V</div>
+            <div>
+              <h3>VLC 播放器</h3>
+              <p class="tagline">万能格式本地播放</p>
+            </div>
+          </div>
+          <p>几乎不挑格式的本地播放器，字幕加载、音频同步与网络串流都免费开放，无强制登录。适合把离线视频长期存放在手机里的用户。</p>
+          <ul class="card-tags"><li>影音</li><li>离线</li><li>无广告弹窗</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">128</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具" data-name="文件管理器 压缩 传输 本地存储">
+          <div class="card-top">
+            <div class="card-icon g">F</div>
+            <div>
+              <h3>轻量文件管理</h3>
+              <p class="tagline">本地目录与压缩包管理</p>
+            </div>
+          </div>
+          <p>支持双栏目录、批量重命名与常见压缩格式解压，核心操作不设次数限制，适合长期清理存储空间、整理截图与下载文件的用户。</p>
+          <ul class="card-tags"><li>工具</li><li>压缩解压</li><li>批量操作</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">96</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="效率" data-name="笔记 待办 清单 同步 记录">
+          <div class="card-top">
+            <div class="card-icon">N</div>
+            <div>
+              <h3>极简笔记与待办</h3>
+              <p class="tagline">文本记录加清单提醒</p>
+            </div>
+          </div>
+          <p>以纯文本为核心，支持标签、定时提醒与本地导出，不把基础记录功能锁在会员后面。适合把灵感和待办混在一起的日常记录场景。</p>
+          <ul class="card-tags"><li>效率</li><li>待办</li><li>导出备份</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">154</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="安全" data-name="安全 扫描 检测 隐私 权限">
+          <div class="card-top">
+            <div class="card-icon g">S</div>
+            <div>
+              <h3>安装包体检工具</h3>
+              <p class="tagline">权限与签名核查</p>
+            </div>
+          </div>
+          <p>安装前查看 apk 的申请权限、签名信息与组件声明，帮助判断来源可疑的安装包，避免过度授权。检测逻辑本地运行，不上传文件。</p>
+          <ul class="card-tags"><li>安全</li><li>权限审计</li><li>本地运行</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">173</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具" data-name="截图 标注 长图 拼图">
+          <div class="card-top">
+            <div class="card-icon">P</div>
+            <div>
+              <h3>截图与长图标注</h3>
+              <p class="tagline">滚动截屏与批注</p>
+            </div>
+          </div>
+          <p>支持滚动长截图、马赛克遮挡与箭头标注，导出不带平台水印。日常用来整理聊天记录、保存教程步骤都够用。</p>
+          <ul class="card-tags"><li>工具</li><li>长截图</li><li>去水印</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">87</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影音" data-name="离线音乐 播放器 均衡器 本地">
+          <div class="card-top">
+            <div class="card-icon g">M</div>
+            <div>
+              <h3>离线音乐播放器</h3>
+              <p class="tagline">本地曲库与均衡器</p>
+            </div>
+          </div>
+          <p>专注播放手机内已有的音频文件，支持均衡器、歌词匹配与播放列表导入，不绑定在线曲库会员，适合音频发烧友自建曲库。</p>
+          <ul class="card-tags"><li>影音</li><li>均衡器</li><li>本地曲库</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">112</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="效率" data-name="扫描 文档 OCR 识别 导出">
+          <div class="card-top">
+            <div class="card-icon">O</div>
+            <div>
+              <h3>文档扫描 OCR</h3>
+              <p class="tagline">拍照转文字与 PDF 导出</p>
+            </div>
+          </div>
+          <p>把纸质材料拍成清晰文档，自动裁边并识别中文文字，导出的 PDF 不带水印。单页识别不限制次数，适合日常票据归档。</p>
+          <ul class="card-tags"><li>效率</li><li>OCR</li><li>PDF</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">141</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具" data-name="计算器 单位换算 汇率 科学计算">
+          <div class="card-top">
+            <div class="card-icon g">C</div>
+            <div>
+              <h3>科学计算与换算</h3>
+              <p class="tagline">函数计算与单位换算</p>
+            </div>
+          </div>
+          <p>科学函数、角度换算与常用单位转换集成在一个界面，历史记录可长期保存，没有解锁高阶运算的付费提示。</p>
+          <ul class="card-tags"><li>工具</li><li>换算</li><li>离线可用</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">64</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="安全" data-name="密码 管理 本地 加密 保管箱">
+          <div class="card-top">
+            <div class="card-icon">K</div>
+            <div>
+              <h3>本地密码保管箱</h3>
+              <p class="tagline">加密存储与随机生成</p>
+            </div>
+          </div>
+          <p>账号信息加密后仅保存在本机，支持随机强密码生成与备份文件导出。没有强制云同步，也不需要按月续费。</p>
+          <ul class="card-tags"><li>安全</li><li>加密存储</li><li>强密码</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">105</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影音" data-name="投屏 屏幕 镜像 无线 显示">
+          <div class="card-top">
+            <div class="card-icon g">T</div>
+            <div>
+              <h3>无线投屏助手</h3>
+              <p class="tagline">局域网屏幕镜像</p>
+            </div>
+          </div>
+          <p>在同一局域网内把手机画面投到电视或电脑，支持镜像与扩展两种模式，基础投屏不计时、不设清晰度门槛。</p>
+          <ul class="card-tags"><li>影音</li><li>投屏</li><li>局域网</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">93</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="效率" data-name="番茄钟 专注 计时 学习 时间">
+          <div class="card-top">
+            <div class="card-icon">F</div>
+            <div>
+              <h3>专注计时器</h3>
+              <p class="tagline">番茄钟与习惯统计</p>
+            </div>
+          </div>
+          <p>提供番茄钟、正计时与阶段统计，锁屏后仍可计时。统计报表免费查看，适合学生和自由职业者安排学习节奏。</p>
+          <ul class="card-tags"><li>效率</li><li>计时</li><li>统计报表</li></ul>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">♡ 有用 <b class="num">79</b></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的应用，换个关键词或切回“全部”分类试试。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">判断标准</span>
+        <h2>如何确认一款 apk 真的“永久免费”</h2>
+        <p>很多应用把基础功能免费、进阶功能订阅写在同一页面里，实际用起来处处受限。下面四条是可以自己动手验证的判断方式。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-item">
+          <div class="guide-num">01</div>
+          <h3>看核心功能是否被锁</h3>
+          <p>安装后先做完完整流程：保存、导出、批量处理。只要其中任意一步弹出付费按钮，就不符合“永久免费”的定义。</p>
+        </article>
+        <article class="guide-item">
+          <div class="guide-num">02</div>
+          <h3>看广告是否可关闭</h3>
+          <p>广告本身不等于不能用，但要能通过设置降低干扰。若开屏广告无法跳过、使用中频繁打断操作，长期体验会明显下降。</p>
+        </article>
+        <article class="guide-item">
+          <div class="guide-num">03</div>
+          <h3>看安装包体积与权限</h3>
+          <p>工具类应用动辄占用几百兆、申请通讯录与短信权限，往往与功能无关。体积合理、权限克制，才更值得长期留在手机里。</p>
+        </article>
+        <article class="guide-item">
+          <div class="guide-num">04</div>
+          <h3>看更新节奏与版本记录</h3>
+          <p>持续修复兼容性问题的应用，才可能在系统升级后继续可用。长期停在两三年前的版本号，遇到新系统容易闪退。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safe">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">安装与安全</span>
+        <h2>下载十大永久免费的软件apk 前，先做这四件事</h2>
+        <p>免费 apk 的风险大多不在价格，而在来源。把下载渠道和安装环节收紧，绝大多数问题可以提前规避。</p>
+        <ul class="check-list">
+          <li>优先选择官网或大型应用商店的原始安装包，避免二手打包站</li>
+          <li>安装前核对包名、签名与所需权限，与本页描述是否一致</li>
+          <li>关闭“未知来源一键安装”，改用手动确认每一步</li>
+          <li>重要数据提前备份，卸载重装前导出配置文件</li>
+        </ul>
+        <button class="btn btn-primary" id="copyBtn">复制本页链接分享</button>
+      </div>
+      <figure class="split-figure">
+        <img src="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=900&q=70" alt="用户在手机上核查免费apk的安装权限与安全提示" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">动态资讯</span>
+        <h2>免费应用生态的近期观察</h2>
+        <p>围绕免费软件生态、apk 分发方式与安卓系统策略的变化，整理近期值得留意的几条动向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=70" alt="安卓开发者讨论免费软件的长期维护模式" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <time datetime="2026-12-18">2026-12-18</time>
+            <h3>免费工具转向“功能自足”路线</h3>
+            <p>一批本地工具类应用开始把订阅入口从主界面移除，改为一次性捐助或完全不设付费项，用户留存反而更稳定。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=70" alt="手机系统侧载应用安全提示界面截图" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <time datetime="2026-12-09">2026-12-09</time>
+            <h3>侧载策略收紧，安装包校验更受重视</h3>
+            <p>新系统版本加强了对未知来源安装包的校验，签名信息与权限清单的透明度，正在成为用户选择 apk 的首要依据。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="用户在多个安卓设备间同步免费应用列表" loading="lazy" width="800" height="500">
+          <div class="news-body">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>多设备用户更看重离线可用性</h3>
+            <p>在通勤、旅行等弱网场景下，可以本地完成核心任务的免费应用更受欢迎，离线能力成为新一代工具类产品的比较点。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于十大永久免费的软件apk 的疑问</h2>
+        <p>下面整理了与免费 apk 下载、长期可用性与安全安装相关的常见问题，点击条目即可展开。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>“永久免费”是不是一定会一直免费？</summary>
+          <p>没有哪款软件能给出绝对承诺，但可以通过判断标准做合理预期：核心功能不依赖账号与订阅、开发者有持续更新记录、不把数据导出等基础能力放进付费项。满足这几条，长期使用的稳定性通常更高。</p>
+        </details>
+        <details>
+          <summary>免费 apk 从哪里下载比较稳妥？</summary>
+          <p>优先到开发者官网或大型应用商店获取原始安装包，并核对版本号与签名。第三方打包站可能存在二次修改、捆绑安装或夹带广告组件的情况，安装前用体检工具检查权限是成本最低的防线。</p>
+        </details>
+        <details>
+          <summary>安装免费 apk 需要给哪些权限？</summary>
+          <p>原则是“用得到才给”。文件管理类需要存储权限，扫描类需要相机权限，播放器在读取本地曲库时也需要存储权限。通讯录、短信、通话记录这类与功能无关的权限应当拒绝。</p>
+        </details>
+        <details>
+          <summary>免费应用广告多，怎么降低干扰？</summary>
+          <p>可以先在应用设置中关闭个性化推荐与开屏广告，部分应用提供“安静模式”。若广告已影响基本操作，例如遮蔽输入框或频繁跳转，说明体验不合格，建议更换替代应用。</p>
+        </details>
+        <details>
+          <summary>系统升级后免费 apk 打不开怎么办？</summary>
+          <p>先确认是否为新系统限制了旧版本 API，再检查是否因权限回收导致功能异常。建议保留重要数据的导出文件，更新到该应用的最新稳定版本后再尝试安装。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这份十大永久免费的软件apk 清单存下来</h2>
+          <p>收藏本页便于随时对比，也可以用搜索框快速定位你需要的免费工具类型。</p>
+        </div>
+        <button class="btn btn-ghost" id="ctaSave">加入我的收藏</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>十大永久免费的软件apk</h3>
+      <p>一个聚焦安卓免费软件与 apk 使用指南的内容站点，围绕长期可用的免费应用、下载安全与安装实践持续更新。</p>
+      <p>本页信息更新于 2026-12-24。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#list">十大榜单</a></li>
+        <li><a href="#guide">筛选与判断</a></li>
+        <li><a href="#safe">安装与安全</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容说明</h3>
+      <ul>
+        <li><a href="#top">返回首页</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#list">分类筛选</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 十大永久免费的软件apk 内容编辑组</span>
+    <span>页面内容仅供软件选择参考，请以官方渠道信息为准</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"十大永久免费的软件apk",
+  "url":"https://example.com/",
+  "description":"盘点十大永久免费的软件apk，介绍长期免费应用的筛选标准、下载渠道与安装注意事项。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-24",
+  "hasPart":[
+    {"@type":"WebPage","name":"十大永久免费的软件apk 精选清单","url":"https://example.com/#list"},
+    {"@type":"WebPage","name":"如何确认一款 apk 真的永久免费","url":"https://example.com/#guide"},
+    {"@type":"WebPage","name":"安装与安全","url":"https://example.com/#safe"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var tip = document.getElementById('resultTip');
+  var empty = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || card.dataset.cat === activeCat;
+      var text = (card.dataset.name || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    tip.textContent = '当前显示 ' + shown + ' 款应用。';
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  var savedCount = 0;
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(liked){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '♡ 有用 <b class="num">' + (n - 1) + '</b>';
+      }else{
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '♥ 已点亮 <b class="num">' + (n + 1) + '</b>';
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        savedCount = Math.max(0, savedCount - 1);
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        savedCount++;
+        showToast('已收藏，共 ' + savedCount + ' 项');
+      }
+    });
+  });
+
+  /* CTA 收藏 */
+  var ctaSave = document.getElementById('ctaSave');
+  ctaSave.addEventListener('click', function(){
+    var on = ctaSave.getAttribute('data-on') === '1';
+    if(on){
+      ctaSave.setAttribute('data-on','0');
+      ctaSave.textContent = '加入我的收藏';
+      showToast('已取消收藏本页');
+    }else{
+      ctaSave.setAttribute('data-on','1');
+      ctaSave.textContent = '✓ 已收藏本页';
+      showToast('本页已加入收藏，感谢支持');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制本页链接，可直接分享');
+      }, function(){
+        showToast('浏览器限制了剪贴板，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('已复制本页链接'); }
+      catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
